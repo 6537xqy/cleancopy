@@ -1,0 +1,125 @@
+:root {
+  --bg: #ffffff;
+  --bg-soft: #f6f7f9;
+  --text: #1c2028;
+  --text-soft: #6b7280;
+  --line: #e6e8ee;
+  --accent: #2f7cf6;
+  --accent-soft: #eaf2ff;
+  --radius: 12px;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 380px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 14px;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px 10px;
+  border-bottom: 1px solid var(--line);
+}
+
+.brand { display: flex; align-items: center; gap: 8px; }
+.brand-name { font-weight: 700; font-size: 15px; letter-spacing: .2px; }
+.brand-name em { font-style: normal; font-weight: 500; color: var(--text-soft); font-size: 12px; margin-left: 2px; }
+
+.icon-btn {
+  border: none;
+  background: transparent;
+  color: var(--text-soft);
+  font-size: 16px;
+  cursor: pointer;
+  padding: 4px 6px;
+  border-radius: 8px;
+  line-height: 1;
+}
+.icon-btn:hover { background: var(--bg-soft); color: var(--text); }
+
+main { padding: 12px 14px 6px; }
+.hidden { display: none !important; }
+
+.state { text-align: center; padding: 26px 8px 30px; color: var(--text-soft); }
+.state .emoji { font-size: 28px; margin: 0 0 8px; }
+.state p { margin: 4px 0; }
+.state .hint { font-size: 12px; line-height: 1.6; }
+
+.spinner {
+  width: 22px; height: 22px; margin: 0 auto 10px;
+  border: 2px solid var(--line); border-top-color: var(--accent);
+  border-radius: 50%; animation: spin .8s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.doc { margin-bottom: 10px; }
+.doc-title {
+  font-size: 15px; font-weight: 700; line-height: 1.45; margin: 0 0 4px;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.doc-site { margin: 0 0 8px; font-size: 12px; color: var(--text-soft); }
+
+.stats { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 0 0 12px; padding: 0; }
+.stats li {
+  background: var(--bg-soft); color: var(--text-soft);
+  border-radius: 999px; padding: 2px 9px; font-size: 12px; line-height: 1.7;
+}
+
+.seg {
+  display: flex; background: var(--bg-soft); border-radius: 10px; padding: 3px; gap: 2px; margin-bottom: 10px;
+}
+.seg-btn {
+  flex: 1; border: none; background: transparent; color: var(--text-soft);
+  font-size: 13px; padding: 7px 0; border-radius: 8px; cursor: pointer;
+  font-family: inherit; transition: background .15s, color .15s;
+}
+.seg-btn:hover { color: var(--text); }
+.seg-btn.active { background: #fff; color: var(--text); font-weight: 600; box-shadow: 0 1px 3px rgba(16,24,40,.1); }
+
+.preview-wrap {
+  border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: #fff;
+}
+.preview {
+  max-height: 190px; overflow: auto; padding: 10px 12px;
+  font-size: 12.5px; line-height: 1.7; color: #333a45; white-space: pre-wrap; word-break: break-word;
+}
+.preview.rich { white-space: normal; }
+.preview.rich h1 { font-size: 17px !important; margin: 0 0 8px !important; }
+.preview.rich h2 { font-size: 15px !important; }
+.preview.rich h3, .preview.rich h4 { font-size: 14px !important; }
+.preview.rich p, .preview.rich li { font-size: 12.5px !important; line-height: 1.7 !important; }
+.preview.rich img { max-width: 100%; height: auto; }
+.preview.rich table { width: 100%; border-collapse: collapse; font-size: 12px; }
+.preview.rich th, .preview.rich td { border: 1px solid var(--line); padding: 3px 5px; }
+
+.primary {
+  width: 100%; margin-top: 12px; padding: 11px 0; border: none; border-radius: 10px;
+  background: var(--accent); color: #fff; font-size: 14px; font-weight: 600; cursor: pointer;
+  font-family: inherit; transition: background .15s, transform .05s;
+}
+.primary:hover { background: #1f6ae0; }
+.primary:active { transform: translateY(1px); }
+.primary.done { background: #1f9d55; }
+.primary:disabled { opacity: .6; cursor: default; }
+
+.footnote { text-align: center; color: var(--text-soft); font-size: 11.5px; margin: 8px 0 2px; }
+kbd {
+  font-family: inherit; font-size: 11px; background: var(--bg-soft);
+  border: 1px solid var(--line); border-radius: 4px; padding: 0 4px;
+}
+
+.bottom {
+  display: flex; gap: 6px; align-items: center; justify-content: center;
+  padding: 8px 0 10px; border-top: 1px solid var(--line); margin-top: 8px;
+  color: var(--text-soft); font-size: 11.5px;
+}
+.bottom a { color: var(--text-soft); text-decoration: none; }
+.bottom a:hover { color: var(--accent); }
