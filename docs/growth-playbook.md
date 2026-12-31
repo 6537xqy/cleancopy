@@ -77,7 +77,7 @@
 ## 五、README：Star 的转化率全在这里
 
 1. **首屏 5 秒**：一句话说清「给谁、解决什么、怎么用」，配一张真实截图（本项目：`docs/popup.svg`）；
-2. **徐章**：版本、Star、License、Manifest V3、零依赖、PRs welcome —— 都是信任信号；
+2. **徽章**：版本、Star、License、Manifest V3、零依赖、PRs welcome —— 都是信任信号；
 3. **对比表**：把「三种格式 / 适合粘到哪」做成表格，用户一眼知道自己需不需要；
 4. **30 秒安装**：步骤编号，别让人读三屏才装上；
 5. **隐私声明**：扩展类项目最容易被问「你是不是在偷我数据」，把「不联网、不上传、最小权限」写在显眼位置；
@@ -133,7 +133,7 @@
 - [x] 20 个 Topics 已设置
 - [x] 18 个 Issue Labels 已建好
 - [x] `v1.0.0` Release + Tag
-- [x] README 首屏截图 + 徐章 + 中英双语
+- [x] README 首屏截图 + 徽章 + 中英双语
 - [x] MIT License / CHANGELOG / PRIVACY
 - [ ] Chrome Web Store 上架（需要开发者账号，$5）
 - [ ] 投稿渠道（V2EX / 少数派 / Reddit …）
