@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1048" viewBox="0 0 760 1048" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#101828" flood-opacity="0.10"/>
+    </filter>
+    <clipPath id="logoClip"><rect x="0" y="0" width="48" height="48" rx="11"/></clipPath>
+  </defs>
+
+  <rect width="760" height="1048" fill="#ffffff"/>
+
+  <!-- header -->
+  <g transform="translate(26,18)">
+    <g clip-path="url(#logoClip)">
+      <rect width="48" height="48" fill="#2f7cf6"/>
+      <ellipse cx="6" cy="0" rx="34" ry="34" fill="#56a0ff"/>
+      <rect x="14" y="10" width="21" height="27" rx="3" fill="#ffffff"/>
+      <polygon points="30,10 35,10 35,15" fill="#cedefa"/>
+      <rect x="18" y="19" width="13" height="2.6" rx="1.3" fill="#2f7cf6"/>
+      <rect x="18" y="24" width="10" height="2.6" rx="1.3" fill="#2f7cf6"/>
+      <circle cx="36" cy="37" r="10" fill="#ffffff"/>
+      <circle cx="36" cy="37" r="8.4" fill="#22c55e"/>
+      <polyline points="32.2,37.4 35.1,40.2 39.8,34.6" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="62" y="26" font-size="27" font-weight="700" fill="#1c2028">净抄</text>
+    <text x="128" y="26" font-size="21" fill="#6b7280">CleanCopy</text>
+    <text x="706" y="26" font-size="26" fill="#6b7280">⚙</text>
+  </g>
+  <line x1="0" y1="84" x2="760" y2="84" stroke="#e6e8ee" stroke-width="2"/>
+
+  <!-- title & meta -->
+  <text x="26" y="160" font-size="30" font-weight="700" fill="#1c2028">把网页内容干净地粘进文档的三个习惯 - 效率笔记</text>
+  <text x="26" y="202" font-size="22" fill="#6b7280">效率笔记</text>
+
+  <!-- stats chips -->
+  <g font-size="21" fill="#6b7280">
+    <rect x="26" y="226" width="96" height="38" rx="19" fill="#f6f7f9"/>
+    <text x="46" y="252">408 字</text>
+    <rect x="132" y="226" width="130" height="38" rx="19" fill="#f6f7f9"/>
+    <text x="152" y="252">约 1 分钟</text>
+    <rect x="272" y="226" width="126" height="38" rx="19" fill="#f6f7f9"/>
+    <text x="292" y="252">1 个表格</text>
+  </g>
+
+  <!-- segmented control -->
+  <rect x="26" y="292" width="708" height="74" rx="20" fill="#f6f7f9"/>
+  <rect x="264" y="298" width="232" height="62" rx="16" fill="#ffffff" filter="url(#shadow)"/>
+  <g font-size="24" fill="#6b7280" text-anchor="middle">
+    <text x="145" y="336">富文本</text>
+    <text x="380" y="336" fill="#1c2028" font-weight="600">Markdown</text>
+    <text x="615" y="336">纯文本</text>
+  </g>
+
+  <!-- preview card -->
+  <rect x="26" y="386" width="708" height="382" rx="24" fill="#ffffff" stroke="#e6e8ee" stroke-width="2"/>
+  <g font-size="24" fill="#333a45">
+    <text x="48" y="440"># 把网页内容干净地粘进文档的三个习惯 - 效率笔记</text>
+    <text x="48" y="512">很多人整理资料的方式是：打开网页，全选，复制，粘贴。</text>
+    <text x="48" y="552">结果文档里多出了一排导航链接、一个“分享到微信”的浮</text>
+    <text x="48" y="592">层，还有一堆大小不一的字体。</text>
+    <text x="48" y="664">其实只要改掉三个小习惯，粘出来的内容就会干净很多，后</text>
+    <text x="48" y="704">续排版的时间也能省下来。</text>
+  </g>
+  <!-- scrollbar hint -->
+  <rect x="712" y="404" width="6" height="46" rx="3" fill="#c9ccd3"/>
+  <rect x="712" y="456" width="6" height="16" rx="3" fill="#e6e8ee"/>
+
+  <!-- copy button -->
+  <rect x="26" y="796" width="708" height="84" rx="20" fill="#2f7cf6"/>
+  <text x="380" y="848" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle">复制正文</text>
+
+  <!-- footnote -->
+  <text x="380" y="920" font-size="21" fill="#6b7280" text-anchor="middle">右键菜单或  Alt + Shift + C  也能一键复制</text>
+
+  <!-- footer -->
+  <line x1="0" y1="956" x2="760" y2="956" stroke="#e6e8ee" stroke-width="2"/>
+  <text x="380" y="1000" font-size="21" fill="#6b7280" text-anchor="middle">GitHub · v1.0.0 · 本地处理，不上传任何内容</text>
+</svg>
