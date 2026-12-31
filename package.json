@@ -1,0 +1,13 @@
+{
+  "name": "cleancopy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "净抄 CleanCopy — 把网页正文干净复制到 Word / 飞书 / Notion / Markdown 的 Chrome 扩展",
+  "scripts": {
+    "test": "node --test tests/run-tests.mjs"
+  },
+  "devDependencies": {
+    "jsdom": "^31.3.0"
+  },
+  "license": "MIT"
+}
