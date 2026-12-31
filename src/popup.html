@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>净抄 CleanCopy</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <img src="../icons/icon48.png" alt="" width="24" height="24" />
+      <span class="brand-name">净抄 <em>CleanCopy</em></span>
+    </div>
+    <button id="open-options" class="icon-btn" title="设置" aria-label="设置">⚙</button>
+  </header>
+
+  <main id="main">
+    <section id="loading" class="state">
+      <div class="spinner"></div>
+      <p>正在提取正文…</p>
+    </section>
+
+    <section id="error" class="state hidden">
+      <p class="emoji">🫧</p>
+      <p id="error-text">这个页面暂时读不了呢</p>
+      <p class="hint">试试普通网页（http / https），浏览器内置页面是不允许扩展读取的哦。</p>
+    </section>
+
+    <section id="result" class="hidden">
+      <div class="doc">
+        <h1 id="doc-title" class="doc-title"></h1>
+        <p id="doc-site" class="doc-site"></p>
+        <ul id="stats" class="stats"></ul>
+      </div>
+
+      <div class="seg" id="modes" role="tablist">
+        <button class="seg-btn" data-mode="rich" role="tab">富文本</button>
+        <button class="seg-btn" data-mode="markdown" role="tab">Markdown</button>
+        <button class="seg-btn" data-mode="text" role="tab">纯文本</button>
+      </div>
+
+      <div class="preview-wrap">
+        <div id="preview" class="preview"></div>
+      </div>
+
+      <button id="copy" class="primary">复制正文</button>
+      <p class="footnote">右键菜单或 <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> 也能一键复制</p>
+    </section>
+  </main>
+
+  <footer class="bottom">
+    <a id="repo-link" href="https://github.com/6537xqy/cleancopy" target="_blank" rel="noreferrer">GitHub</a>
+    <span>·</span>
+    <span id="version">v1.0.0</span>
+    <span>·</span>
+    <span>本地处理，不上传任何内容</span>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
