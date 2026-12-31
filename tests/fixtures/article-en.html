@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>How to Keep Web Content Clean | Example Blog</title>
+  <meta property="og:site_name" content="Example Blog" />
+</head>
+<body>
+  <header class="site-header">
+    <a href="/">Example Blog</a>
+    <nav>
+      <a href="/home">Home</a>
+      <a href="/about">About</a>
+      <a href="/subscribe">Subscribe</a>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Popular posts</h3>
+      <ul>
+        <li><a href="/p1">Ten tips for a tidy inbox</a></li>
+        <li><a href="/p2">Why your notes never get read</a></li>
+        <li><a href="/p3">A short guide to copy and paste</a></li>
+      </ul>
+    </aside>
+
+    <article class="post-content">
+      <h1>How to Keep Web Content Clean</h1>
+      <p class="byline">By Ada Writer · 2026-12-01 · 6 min read</p>
+
+      <p>Copying an article from a web page into a document is usually a mess. You get the navigation bar, the cookie banner, the "related posts" block, and a pile of fonts that never quite match what you wanted.</p>
+
+      <p>The reason is simple: a web page is built to be displayed, not to be reused. Every element carries layout, tracking and advertising along with the words you actually care about.</p>
+
+      <h2>What makes a paragraph worth keeping</h2>
+      <p>Most readable articles share a few signals. Paragraphs are long, they contain punctuation, and they sit inside a container that holds many other paragraphs. Navigation links are short and crowded together.</p>
+
+      <ul>
+        <li>Long paragraphs with commas and periods are strong signals.</li>
+        <li>Containers with words like "content" or "article" in the class name get a bonus.</li>
+        <li>Blocks full of links, such as sidebars, are usually noise.</li>
+      </ul>
+
+      <h2>Formatting that survives the trip</h2>
+      <p>When you paste into a word processor, headings, lists and tables are the parts people miss most. The table below shows what each target format supports.</p>
+
+      <table>
+        <thead>
+          <tr><th>Target</th><th>Headings</th><th>Tables</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Word</td><td>Yes</td><td>Yes</td></tr>
+          <tr><td>Markdown</td><td>Yes</td><td>GFM</td></tr>
+          <tr><td>Plain text</td><td>No</td><td>No</td></tr>
+        </tbody>
+      </table>
+
+      <p>If you need to keep a snippet of code, fenced blocks are the way to go:</p>
+
+      <pre><code class="language-js">function clean(text) {
+  return text.replace(/\s+/g, ' ').trim();
+}</code></pre>
+
+      <blockquote>
+        <p>The best clipboard is the one that does not surprise you.</p>
+      </blockquote>
+
+      <figure>
+        <img src="/images/paste-flow.png" alt="Paste flow diagram" />
+        <figcaption>The paste flow, from page to document.</figcaption>
+      </figure>
+
+      <p>Finally, read the result once before you send it. A quick glance catches a stray caption or a missing table header.</p>
+    </article>
+
+    <div class="related-posts">
+      <h3>Related</h3>
+      <ul>
+        <li><a href="/r1">Read more about clipboards</a></li>
+        <li><a href="/r2">Read more about markdown</a></li>
+        <li><a href="/r3">Read more about tables</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="comments">
+    <h3>Comments</h3>
+    <p>Great article, thanks for sharing this with everyone!</p>
+    <p>I tried this and it really helped me organize my research notes.</p>
+  </div>
+
+  <footer class="site-footer">
+    <p>© 2026 Example Blog. All rights reserved.</p>
+  </footer>
+</body>
+</html>
