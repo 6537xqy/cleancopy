@@ -1,0 +1,71 @@
+:root {
+  --bg: #f5f6f8;
+  --card: #ffffff;
+  --text: #1c2028;
+  --text-soft: #6b7280;
+  --line: #e6e8ee;
+  --accent: #2f7cf6;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.page { max-width: 620px; margin: 0 auto; padding: 36px 20px 60px; }
+
+.head { display: flex; gap: 14px; align-items: center; margin-bottom: 22px; }
+.head h1 { margin: 0; font-size: 20px; }
+.head p { margin: 2px 0 0; color: var(--text-soft); font-size: 13px; }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 18px 20px 8px;
+  margin-bottom: 16px;
+}
+.card h2 { margin: 0 0 10px; font-size: 15px; }
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 11px 0;
+  border-top: 1px solid var(--line);
+  cursor: pointer;
+}
+.card h2 + .row { border-top: none; }
+.row strong { display: block; font-weight: 600; font-size: 14px; }
+.row em { display: block; font-style: normal; color: var(--text-soft); font-size: 12.5px; }
+.row.radio { justify-content: flex-start; align-items: flex-start; }
+.row.radio input { margin-top: 4px; }
+.row.switch input { width: 18px; height: 18px; accent-color: var(--accent); }
+
+.actions { display: flex; align-items: center; gap: 10px; margin-top: 4px; }
+
+.primary {
+  border: none; border-radius: 10px; padding: 10px 22px;
+  background: var(--accent); color: #fff; font-size: 14px; font-weight: 600; cursor: pointer;
+  font-family: inherit;
+}
+.primary:hover { background: #1f6ae0; }
+.ghost {
+  border: 1px solid var(--line); border-radius: 10px; padding: 10px 16px;
+  background: #fff; color: var(--text); font-size: 14px; cursor: pointer; font-family: inherit;
+}
+.ghost:hover { border-color: #c9d2e3; }
+.status { color: #1f9d55; font-size: 13px; }
+
+.note { color: var(--text-soft); font-size: 12.5px; margin-top: 20px; line-height: 1.8; }
+kbd {
+  font-family: inherit; font-size: 12px; background: #fff;
+  border: 1px solid var(--line); border-radius: 4px; padding: 0 5px;
+}
