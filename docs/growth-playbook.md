@@ -131,9 +131,10 @@
 ## 九、本项目当前进度
 
 - [x] 20 个 Topics 已设置
-- [x] 18 个 Issue Labels 已建好
+- [x] 19 个 Issue Labels 已建好
 - [x] `v1.0.0` Release + Tag
 - [x] README 首屏截图 + 徽章 + 中英双语
 - [x] MIT License / CHANGELOG / PRIVACY
+- [x] GitHub Actions 自动跑单元测试（已结绿）
 - [ ] Chrome Web Store 上架（需要开发者账号，$5）
 - [ ] 投稿渠道（V2EX / 少数派 / Reddit …）
